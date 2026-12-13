@@ -6,6 +6,9 @@
 | **Cost** | a few cents (load balancer and two servers for about an hour) |
 | **You need** | An AWS administrator user (the IAM lab), the AWS CLI v2 configured for it, Python 3 and a terminal, curl |
 
+> [!TIP]
+> **Read this the day before:** [`before.pdf`](before.pdf) is one page with the problem, the steps, the key ideas and the traps of this lab. It takes five minutes.
+
 ## How this lab works
 
 1. **Fork** this repository to your own GitHub account (button at the top right).
@@ -28,7 +31,7 @@
 
 ## 🎬 The situation
 
-<p align="center"><img src="assets/gifs/situation.gif?v=7b181899" width="300" alt="Requests flow through a load balancer to three targets; when target 2 fails its health check the balancer skips it"></p>
+<p align="center"><img src="assets/gifs/situation.gif?v=141c7735" width="300" alt="Requests flow through a load balancer to three targets; when target 2 fails its health check the balancer skips it"></p>
 
 On Black Friday, a shop chain printed Clippy short links on every poster. At 08:02 the single server behind them ran out of memory and was gone for four minutes, while customers scanned QR codes that said "error". The fix is the classic one: an **Application Load Balancer** in front of an **Auto Scaling group** of two servers in two availability zones. You build it, then you terminate a server while you watch the URL.
 
